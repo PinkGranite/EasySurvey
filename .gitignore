@@ -1,0 +1,69 @@
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# Editors and local workspace settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+/.claude/
+/.codex/
+CLAUDE.local.md
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+token.json
+
+# Python bytecode, environments, tooling, and coverage output
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+/plugins/claude/
+
+# Logs and temporary render output
+*.log
+tmp/
+temp/
+
+# Generated survey workspaces live next to input materials by default.
+.easysurvey/
+.experiment/
+
+# Local case-study and release-development material
+/assets/title_page_ai_scientist_gpt_image2.png
+/docs/improvement_plan.md
+/scripts/build_tw62_submission.py
+/tests/test_tw62_submission.py
+
+# Local agent/runtime state
+.omx/
